@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- one css -->
+    <link href="put.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>mandala-framer-website</title>
+</head>
+<body>
+    <div class="lg:px-18 lg:py-3 max-lg:p-4 absolute bg-transparent z-50 top-0 w-full">
+    <!-- Header -->
+        <div class="flex items-center justify-between">
+            <div class="md:w-[11%] max-md:w-[30%] max-sm:w-[40%]">
+                <img class="" src="https://framerusercontent.com/images/UnH7G5CLZ64eQDCtVYm5LKPN0.png?scale-down-to=512" alt="">
+            </div>
+            <div class="md:w-2/3">
+                <div class="flex justify-between items-center">
+                    <ul class="flex gap-10 max-md:hidden">
+                    <a href="#" class="text-[#100e0e] relative inline-block group text-xl tracking-tight capitalize">projects
+                        <span class="absolute left-0 bottom-0 h-1.5 w-0 bg-[#ffe031] transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#" class="text-[#100e0e] relative inline-block group text-xl tracking-tight capitalize">About Us
+                        <span class="absolute left-0 bottom-0 h-1.5 w-0 bg-[#ffe031] transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#" class="text-[#100e0e] relative inline-block group text-xl tracking-tight capitalize">Blog
+                        <span class="absolute left-0 bottom-0 h-1.5 w-0 bg-[#ffe031] transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#" class="text-[#100e0e] relative inline-block group text-xl tracking-tight capitalize">Contact Us
+                        <span class="absolute left-0 bottom-1 h-1.5 w-0 bg-[#ffe031] transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                </ul>
+                <div class="flex gap-8 max-md:hidden">
+                    <button class="flex items-center gap-1 relative group ps-3 pe-2 py-[8px] text-[#100e0e] text-[16px] tracking-tight font-medium border border-[#100e0e26] rounded-4xl overflow-hidden">
+                        <span class="absolute inset-0 bg-[#ffe031] translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
+                        <span class="relative transition duration-300 text-[16px]">Start a Project</span>
+                        <span class="bg-[#ffe031] px-2 py-[2px] rounded-full relative z-10 group-hover:bg-black group-hover:text-[#ffe031] ">
+                            <i class="fa-solid fa-arrow-right text-lg"></i>
+                        </span>
+                    </button>
+                </div>
+                </div>
+            </div>
+            <div class="max-md:visible md:hidden">
+                <i id="toggleDrawer" class="fa-solid fa-bars-staggered bg-[#100e0e] text-white text-xl p-2 rounded-full "></i>
+            </div>
+            <div class="max-md:visible md:hidden max-md:flex-col absolute z-50">
+                <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"></div>
+                <!-- Offcanvas Sidebar -->
+                <div id="drawer" class=" fixed top-0 left-0 h-full w-64 bg-white shadow-lg transform -translate-x-full transition-transform duration-300 z-50">
+                    <div class="w-[80%] p-2">
+                        <img class="" src="https://framerusercontent.com/images/UnH7G5CLZ64eQDCtVYm5LKPN0.png?scale-down-to=512" alt="">
+                    </div>
+                        <div class="flex flex-col my-6">
+                            <ul class=" flex flex-col gap-4 p-4 space-y-2">
+                            <a href="#" class="text-[#100e0e] text-xl font-medium">projects</a>
+                            <a href="#" class="text-[#100e0e] text-xl font-medium">About Us</a>
+                            <a href="#" class="text-[#100e0e] text-xl font-medium">Blog</a>
+                            <a href="#" class="text-[#100e0e] text-xl font-medium">Contact Us</a>
+                        </ul>
+                        <button class="flex items-center justify-between m-4 relative group ps-4 pe-2 py-1 text-[#100e0e] text-xl font-medium border border-[#100e0e26] rounded-4xl overflow-hidden">
+                            <span class="absolute inset-0 bg-[#ffe031] translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
+                            <span class="relative transition duration-300">Gradient Hover</span>
+                            <span class="bg-[#ffe031] px-2 py-[2px] rounded-full relative z-10 group-hover:bg-black group-hover:text-[#ffe031] ">
+                                <i class="fa-solid fa-arrow-right text-lg"></i>
+                            </span>
+                        </button>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- hero section  -->
+    <section class="relative mb-4 h-[530px] ">
+        <video class="w-full h-full object-cover opacity-20 mask-b-from-20% mask-b-to-80%" autoplay muted src="https://framerusercontent.com/assets/yRnijo7PDqWkI1jNm8VMsqdm4.mp4" frameborder="0"></video>
+        <div class="flex flex-col justify-center">
+            <div class="absolute lg:top-60 max-lg:top-40 max-md:top-32 max-sm:top-18 w-full md:px-16 md:py-6 max-md:p-4 ">
+            <div class="px-6 flex max-md:flex-col lg:justify-between md:gap-6 max-md:gap-2">
+                <div class="md:leading-16 flex flex-col md:gap-6">
+                    <h1 class="lg:text-7xl text-[#100e0e] tracking-tighter max-lg:text-5xl  max-sm:text-[25px] flex items-center gap-2 font-medium "><span>Scale</span>
+                        <div class="w-[14%] h-full object-cover max-md:hidden">
+                            <img class="rounded-xl w-full h-full object-cover" src="https://framerusercontent.com/images/8o8hcfhNm6n82YsK7SobfnscJI.png" alt="">
+                        </div>
+                        <span class="lg:text-7xl text-[#100e0e] max-lg:text-5xl max-sm:text-[25px]">Your Brand</span>
+                    </h1>
+                    <span>
+                    <h1 class="lg:text-7xl text-[#100e0e] tracking-tighter max-lg:text-5xl max-sm:text-[25px] flex items-center gap-3 font-medium">With Growth Experts</h1>
+                    </span>
+                </div>
+                    <div class="flex flex-col md:items-end md:text-end justify-end gap-4"> 
+                        <div class="md:w-9/12">
+                            <!-- #696969 -->
+                            <p class="md:text-[17px] max-md:text-[16px] max-sm:text-sm text-[#696969] font-sans font-normal">We builds bold brands, powerful campaigns, and digital experiences that drive real results.</p>
+                        </div>
+                        <div class="visible max-md:hidden">
+                            <button class="flex items-center gap-3 relative group ps-4 pe-2 py-1 bg-black text-white text-xl font-medium border border-[#100e0e26] rounded-4xl overflow-hidden">
+                                <span class="absolute -bottom-5 left-1/2 w-0 h-0 bg-[#ffe031] rounded-full group-hover:w-96 group-hover:h-96 transform -translate-x-1/2 transition-all duration-500 ease-out z-0"></span>
+                                <span class="relative transition duration-300 group-hover:text-black text-[16px]">Start a Project</span>
+                                <span class="bg-[#ffe031] px-2 py-[2px] rounded-full relative z-10 group-hover:bg-black group-hover:text-[#ffe031] text-black ">
+                                    <i class="fa-solid fa-arrow-right text-lg"></i>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- section A -->
+    <section class=" lg:px-10 lg:py-4 max-lg:p-6 max-md:p-4 shadow-">
+        <div class="flex lg:px-10 lg:py-4 max-lg:p-2 border-t border-[#e8e8e8]">
+            <div class="flex items-center max-sm:hidden lg:w-[20%] max-lg:w-[40%]">
+                <h2 class="lg:text-[16px] max-lg:text-[16px] text-[#474747] uppercase leading-5 font-medium tracking-widest font-sans ">trusted by:</h2>
+            </div>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/VdZYGP1aARcAIODj5sWnjn1vDac.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/cKWxePeq3jR2Saj0Xn8To9npdU.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/fG5uqOgl43qhhiPH56hF84UrTs.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/zePNmwKsJJlIjKuawASK80nPtk.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/Za3YaKBZ4ieum1B0ieifAFdPik.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/VdZYGP1aARcAIODj5sWnjn1vDac.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/VdZYGP1aARcAIODj5sWnjn1vDac.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/cKWxePeq3jR2Saj0Xn8To9npdU.png?scale-down-to=512" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="w-[80%]" src="https://framerusercontent.com/images/fG5uqOgl43qhhiPH56hF84UrTs.png?scale-down-to=512" alt="">
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- Section B -->
+    <section class="lg:px-20 lg:py-8 max-lg:p-6 max-md:p-4">
+        <div class="w-full lg:mt-16">
+            <img class="w-full object-cover bg-cover h-[450px] rounded-3xl " src="https://framerusercontent.com/images/F48A6pWkWIaZeCI9GV6DJaaew0.jpg?scale-down-to=2048" alt="">
+        </div>
+        <div class="md:my-10 max-md:my-6">
+            <div class="lg:flex justify-between ">
+                <div class="flex flex-col gap-4 lg:w-[40%] w-full">
+                    <h3 class="md:text-5xl max-md:text-3xl font-normal">Grow <span class="border-[#ffe031] border-b-8 italic font-normal md:text-4xl max-md:text-3xl ">10x </span>  Smarter,
+                        <p class="md:text-5xl max-md:text-3xl font-normal">Better, Faster</p>
+                    </h3>
+                        <div>
+                            <p class="md:text-lg max-md:text-sm">With a decade of expertise, We crafts bold brands and high-impact campaigns that get results. From   to execution, we create with purpose and scale with precision.</p>
+                        </div>
+                        <div class="w-fit">
+                            <a class="text-lg font-medium border rounded-3xl border-[#e8e8e8] text-black py-2 px-4 flex gap-4 items-center" href="#">About Us <i class="fa-solid fa-arrow-right p-2 rounded-full bg-amber-300 text-black"></i> </a>
+                        </div>
+                </div>
+                <div class="flex mx-2 flex-col items-center gap-2 max-md:my-4 lg:w-[40%] w-full lg:mb-10">
+                    <div class="sm:flex justify-between max-md:gap-6 max-md:mx-2 justify-self-start w-full">
+                        <div>
+                        <h3 class="md:text-7xl max-md:text-3xl font-medium">100+</h3>
+                        <p class="text-lg font-normal py-3">Brands Transformed</p>
+                    </div>
+                    <div>
+                        <h3 class="md:text-7xl max-md:text-3xl font-medium">300M+</h3>
+                        <p class="text-lg font-normal py-3">Impressions Generated</p>
+                    </div>
+                    </div>
+                    <div class="sm:flex justify-between max-md:gap-6 max-md:mx-2 justify-self-start w-full">
+                        <div>
+                        <h3 class="md:text-7xl max-md:text-3xl font-medium">5x</h3>
+                        <p class="text-lg font-normal py-3">Average ROI on Campaigns</p>
+                    </div>
+                    <div>
+                        <h3 class="md:text-7xl max-md:text-3xl font-medium">25M+</h3>
+                        <p class="text-lg font-normal py-3">in Client Revenue Growth</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section C-->
+    <section class="bg-[#f5f5f5] lg:px-20 lg:py-12 max-lg:py-8 max-lg:px-6 max-md:p-4">
+        <div class="mt-8 md:py-8">
+            <div class="flex gap-4 items-center">
+                <h3 class="uppercase text-[16px] font-medium tracking-widest font-sans">projects</h3>
+                <span class="border-[#e8e8e8] border-b-1 w-full"></span>
+            </div>
+            <div>
+                <div class="lg:flex justify-between my-4">
+                    <div class="lg:w-[60%]">
+                        <h3 class="md:text-5xl max-md:text-3xl font-normal text-[#100e0e]">See how brands made <span class="border-[#ffe031] border-b-8 italic md:text-[45px] max-md:text-3xl ">impact</span>
+                        <h3 class="md:text-5xl max-md:text-3xl font-normal text-[#100e0e]">through our collaboration</h3>
+                    </h3>
+                    </div>
+                    <div class="lg:w-[15%] max-lg:w-fit max-md:my-3">
+                        <a class="md:text-lg max-md:text-sm font-medium border md:rounded-3xl max-md:rounded-lg border-[#e7e5e5] text-black md:py-2 md:px-4 max-md:py-1 max-md:px-3 flex items-center justify-between max-lg:gap-4" href="#">About Us <i class="fa-solid fa-arrow-right p-2 rounded-full bg-amber-300 text-black"></i> </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="relative flex flex-col gap-16">
+            <div class="md:flex max-md:sticky max-md:top-28 bg-white rounded-2xl shadow-xl bg-cover">
+                <div class="md:w-1/2 overflow-hidden h-full bg-cover">
+                    <img class="w-full h-full hover:scale-125 md:rounded-s-2xl max-md:rounded-t-2xl transition-all duration-700 ease-in object-cover md:h-[460px] max-md:h-[400px] max-md:bg-cover" src="https://framerusercontent.com/images/fj6vHdxwJmXxa3SWyxXCZlXjk.png" alt="">
+                </div>
+                <div class="flex flex-col justify-between md:py-8 md:px-12 max-md:py-4 max-md:px-4 ">
+                    <div class="md:w-1/6 max-md:max-w-1/3 object-cover bg-cover max-sm:max-w-1/2">
+                        <img class="object-cover w-full bg-cover" src="https://framerusercontent.com/images/84YS9XgnmmKr38ktgvd84LULvQU.png?scale-down-to=512" alt="">
+                    </div>
+                    <h3 class="md:text-4xl max-md:text-2xl max-md:my-3 font-medium">Nuvé’s rebrand driving 70% sales growth in just 2 years</h3>
+                    <div class="flex gap-6 md:justify-between flex-wrap mb-2 pb-3 border-b-1 border-gray-200">
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <a class="border-[#d5d5d5] border text-[#696969] py-2 px-4 rounded-3xl font-normal" href="#">CopyWriting</a>
+                        <a class="border-[#d5d5d5] border text-[#696969] py-2 px-4 rounded-3xl font-normal" href="#">Branding</a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:flex max-md:sticky max-md:top-28 bg-white rounded-2xl shadow-xl bg-cover">
+                <div class="md:w-1/2 overflow-hidden h-full bg-cover">
+                    <img class="w-full h-full hover:scale-125 md:rounded-s-2xl max-md:rounded-t-2xl transition-all duration-700 ease-in object-cover md:h-[460px] max-md:h-[400px] max-md:bg-cover" src="https://framerusercontent.com/images/nGratkgH0XMxhM3liASJzgWM.png" alt="">
+                </div>
+                <div class="flex flex-col justify-between md:py-8 md:px-12 max-md:py-4 max-md:px-4 ">
+                    <div class="md:w-1/6 max-md:max-w-1/3 object-cover bg-cover max-sm:max-w-1/2">
+                        <img class="object-cover w-full bg-cover" src="https://framerusercontent.com/images/84YS9XgnmmKr38ktgvd84LULvQU.png?scale-down-to=512" alt="">
+                    </div>
+                    <h3 class="md:text-4xl max-md:text-2xl max-md:my-3 font-medium">Nuvé’s rebrand driving 70% sales growth in just 2 years</h3>
+                    <div class="flex gap-6 md:justify-between flex-wrap mb-2 pb-3 border-b-1 border-gray-200">
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <a class="border-[#d5d5d5] border text-[#696969] py-2 px-4 rounded-3xl font-normal" href="#">CopyWriting</a>
+                        <a class="border-[#d5d5d5] border text-[#696969] py-2 px-4 rounded-3xl font-normal" href="#">Branding</a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:flex max-md:sticky max-md:top-32 bg-white rounded-2xl shadow-xl bg-cover">
+                <div class="md:w-1/2 overflow-hidden h-full bg-cover">
+                    <img class="w-full h-full hover:scale-125 md:rounded-s-2xl max-md:rounded-t-2xl transition-all duration-700 ease-in object-cover md:h-[460px] max-md:h-[400px] max-md:bg-cover" src="https://framerusercontent.com/images/XhizZ9F3sgdo3v5YK01pJGqNV4.jpg?scale-down-to=2048" alt="">
+                </div>
+                <div class="flex flex-col justify-between md:py-8 md:px-12 max-md:py-4 max-md:px-4 ">
+                    <div class="md:w-1/6 max-md:max-w-1/3 object-cover bg-cover max-sm:max-w-1/2">
+                        <img class="object-cover w-full bg-cover" src="https://framerusercontent.com/images/84YS9XgnmmKr38ktgvd84LULvQU.png?scale-down-to=512" alt="">
+                    </div>
+                    <h3 class="md:text-4xl max-md:text-2xl max-md:my-3 font-medium">Nuvé’s rebrand driving 70% sales growth in just 2 years</h3>
+                    <div class="flex gap-6 md:justify-between flex-wrap mb-2 pb-3 border-b-1 border-gray-200">
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                        <div class="flex-col flex gap-2">
+                            <h3 class="md:text-3xl max-md:text-[23px] font-medium">70%</h3>
+                            <span class="text-[#a5a5a5] font-medium">Increase in Sales</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <a class="border-[#d5d5d5] border text-[#696969] py-2 px-4 rounded-3xl font-normal" href="#">CopyWriting</a>
+                        <a class="border-[#d5d5d5] border text-[#696969] py-2 px-4 rounded-3xl font-normal" href="#">Branding</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section C  -->
+    <section class="bg-[#100e0e] relative lg:py-4">
+                <div class="lg:py-28 max-lg:p-4 h-full ">
+                    <div class="flex gap-4 items-center lg:px-16 h-full">
+                        <h3 class="uppercase text-[#a5a5a5] text-[16px] font-medium font-sans tracking-wider">Services</h3>
+                        <span class="border-[#353535] border-b-1 w-full"></span>
+                    </div>
+                    <div>
+                        <div class="group-hover:text-black hover:bg-white ineer-div ease-in transition-all duration-800 py-4 lg:px-14 my-4 max-lg:px-8 flex w-full">
+                        <div class="md:h-[200px] w-full items-center iner-div-2 group-hover:text-black md:flex justify-between gap-10 border-b border-[#353535]">
+                            <div class="sm:w-1/5 inner-h1 flex gap-4 max-md:flex-col text-white transform group-hover:translate-x-4 ease-in transition-all duration-700 ">
+                                <h1 class="text-lg font-medium">01 .</h1>
+                                <h2 class="md:text-5xl max-md:text-3xl ">Branding</h2>
+                            </div>
+                            <div class="sm:w-1/5 group-hover-visible hidden">
+                                <p class="lg:leading-11 max-lg:ledding-10 max-md:my-3 md:text-[16px] max-md:text-sm font-normal font-sans">Logo & Visual Identity Design
+                                    Brand Strategy & Positioning
+                                    Brand Voice & Copywriting
+                                    Packaging & Print Design
+                                    Rebranding & Brand Refresh
+                                </p>
+                            </div>
+                            <div class="sm:w-1/4 h-[200px] group-hover-visible group-hover hidden transition-all duration-700 ease-in">
+                                <img class="w-full h-full object-cover rounded-xl" src="https://framerusercontent.com/images/Go08fzrOBp7HrQWMw8ZJw1tHZAw.png" alt="">
+                            </div>
+                        </div>
+                        </div>
+                        <div class="group-hover:text-black hover:bg-white ineer-div ease-in transition-all duration-800 py-4 lg:px-14 my-4 max-lg:px-8 flex w-full">
+                            <div class="md:h-[200px] w-full items-center iner-div-2 group-hover:text-black md:flex justify-between gap-10 border-b border-[#353535]">
+                                <div class="sm:w-1/4 inner-h1 flex gap-4 max-md:flex-col text-white transform group-hover:translate-x-4 ease-in transition-all duration-700 ">
+                                    <h1 class="text-lg font-medium">02 .</h1>
+                                    <h2 class="md:text-5xl max-md:text-3xl">Social Media</h2>
+                                </div>
+                                <div class="sm:w-1/5 group-hover-visible hidden">
+                                    <p class="lg:leading-11 max-lg:ledding-10 max-md:my-3 md:text-[16px] max-md:text-sm font-normal font-sans">
+                                        Content Creation & Graphics
+                                        Social Media Management
+                                        Influencer Marketing
+                                        Paid Social Ads
+                                        Social Media Strategy & Audits
+                                    </p>
+                                </div>
+                                <div class="sm:w-1/4 h-[200px] group-hover-visible group-hover hidden transition-all duration-700 ease-in">
+                                    <img class="w-full h-full object-cover rounded-xl" src="https://framerusercontent.com/images/KJbg5mEaF0fmBwjXyHWXmx0Kk.png?scale-down-to=512" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group-hover:text-black hover:bg-white ineer-div ease-in transition-all duration-800 py-4 lg:px-14 my-4 max-lg:px-8 flex w-full">
+                            <div class="md:h-[200px] w-full items-center iner-div-2 group-hover:text-black md:flex justify-between gap-10 border-b border-[#353535]">
+                                <div class="md:w-2/6 inner-h1 flex gap-4 max-md:flex-col text-white transform group-hover:translate-x-4 ease-in transition-all duration-700 ">
+                                    <h1 class="text-lg font-medium">03 .</h1>
+                                    <h2 class="md:text-5xl max-md:text-3xl">Digital Marketing</h2>
+                                </div>
+                                <div class="md:w-1/5 group-hover-visible hidden">
+                                    <p class="lg:leading-11 max-lg:ledding-10 max-md:my-3 md:text-[16px] max-md:text-sm font-normal font-sans">
+                                        SEO & Content Marketings
+                                        PPC & Google Ads
+                                        Email Marketing & Automation
+                                        Website Design & Development
+                                        Conversion Rate Optimization (CRO)
+                                    </p>
+                                </div>
+                                <div class="md:w-1/4 h-[200px] group-hover-visible group-hover hidden transition-all duration-700 ease-in">
+                                    <img class="w-full h-full object-cover rounded-xl" src="https://framerusercontent.com/images/zFpc3Ysahw69ELG8y0djJ1jKHqQ.png?scale-down-to=512" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section D  -->
+    <section class="bg-[#f5f5f5] lg:px-20 lg:py-16 max-lg:py-8 max-lg:px-6 max-md:p-4">
+        <div class="flex flex-col items-center gap-8 justify-center">
+                <div class="lg:w-[60%] text-center">
+                    <h3 class="md:text-5xl max-md:text-2xl font-medium">What sets us <span class="border-[#ffe031] border-b-8 italic "> part</span>
+                        <span>From others</span>
+                    </h3>
+                </div>
+                <div class="flex justify-center items-center text-center mt-4">
+                    <h1 class="md:text-2xl max-md:text-xl font-medium">We don’t settle for average, and neither should you.</h1>
+                </div>
+            </div>
+        <div class="my-8 flex justify-center">
+            <div class="bg-white shadow-2xl/30 rounded-2xl p-4 lg:w-9/14 max-lg:w-9/9 md:flex ">
+                <div class="bg-[#100e0e] px-6 py-4 rounded-xl md:w-1/2 flex-col gap-6 ">
+                    <div class="w-1/3 my-4">
+                        <img class="w-full object-cover" src="https://framerusercontent.com/images/Ghngp1eoBYcwLedKoVMNKj2yEW0.png?scale-down-to=512" alt="">
+                    </div>
+                    <div>
+                        <ul class="mt-6 flex flex-col gap-4">
+                            <li class="text-[18px] font-medium text-white flex items-center gap-3 border-b border-[#353535] pb-4"><i class="fa-solid fa-check text-[#ffe031]"></i> Generic, one-size-fits-all</li>
+                            <li class="text-[18px] font-medium text-white flex items-center gap-3 border-b border-[#353535] pb-4"><i class="fa-solid fa-check text-[#ffe031]"></i> Clear pricing, no hidden fees</li>
+                            <li class="text-[18px] font-medium text-white flex items-center gap-3 border-b border-[#353535] pb-4"><i class="fa-solid fa-check text-[#ffe031]"></i> Agile, efficient, no delays</li>
+                            <li class="text-[18px] font-medium text-white flex items-center gap-3 border-b border-[#353535] pb-4"><i class="fa-solid fa-check text-[#ffe031]"></i> Flexible terms, no long contracts</li>
+                            <li class="text-[18px] font-medium text-white flex items-center gap-3 pb-4"><i class="fa-solid fa-check text-[#ffe031]"></i> Direct access to experts</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="md:px-6 py-4 max-md:px-3 rounded-xl md:w-1/2 flex flex-col justify-center">
+                    <div class="mb-6">
+                        <h3 class="text-[16px] font-medium font-sans text-[#100e0e] sm:ps-5">Other Agencies</h3>
+                    </div>
+                    <div>
+                        <ul class="my-3 md:mx-4 flex flex-col gap-4">
+                            <li class="text-[16px] font-medium font-sans text-[#a5a5a5] flex items-center gap-3 border-b border-[#e8e8e8] pb-4"><i class="fa-solid fa-xmark text-[#a5a5a5]"></i> Generic, one-size-fits-all</li>
+                            <li class="text-[16px] font-medium font-sans text-[#a5a5a5] flex items-center gap-3 border-b border-[#e8e8e8] pb-4"><i class="fa-solid fa-xmark text-[#a5a5a5]"></i> Vague reports, surprise costs</li>
+                            <li class="text-[16px] font-medium font-sans text-[#a5a5a5] flex items-center gap-3 border-b border-[#e8e8e8] pb-4"><i class="fa-solid fa-xmark text-[#a5a5a5]"></i> Slow processes, missed deadlines</li>
+                            <li class="text-[16px] font-medium font-sans text-[#a5a5a5] flex items-center gap-3 border-b border-[#e8e8e8] pb-4"><i class="fa-solid fa-xmark text-[#a5a5a5]"></i> Locked into lengthy agreements</li>
+                            <li class="text-[16px] font-medium font-sans text-[#a5a5a5] flex items-center gap-3 border-[#e8e8e8] pb-4"><i class="fa-solid fa-xmark text-[#a5a5a5]"></i> Generic account managers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section E  -->
+    <section class="bg-[#100e0e] lg:px-12 lg:pb-12 lg:pt-28 max-lg:py-4 max-lg:px-6 max-md:p-4">
+        <div class="">
+            <div class="flex gap-4 items-center lg:px-10 h-full">
+                <h3 class="uppercase text-[#a5a5a5] text-[16px] font-medium font-sans tracking-widest">Testimonials</h3>
+                <span class="border-[#353535] border-b-1 w-full"></span>
+            </div>
+            <div class="lg:px-10 max-lg:px-2 my-6 lg:flex justify-between gap-8">
+                <div class="lg:w-2/10 max-lg:my-6">
+                    <div class=" text-[#a5a5a5] font-normal font-sans relative max-lg:h-[140px]">
+                    <p class="leading-5 font-sans font-normal">We deliver data-driven and result-focused deliverables. Hear what they say about us.</p>
+                        <div class="flex gap-5 absolute top-24 left-12">
+                            <i class="fa-solid fa-arrow-right swiper-button-prev text-xl"></i>
+                            <i class="fa-solid fa-arrow-left swiper-button-next text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-8/12 ">
+                    <div class="swiper mySwiper2">
+                        <div class="swiper-wrapper">
+                        <div class="swiper-slide"> 
+                            <div class="text-white flex flex-col md:gap-7 max-md:gap-4">
+                                <div class="w-1/7">
+                                    <img src="https://framerusercontent.com/images/QXcudbpjF5zqOZbkBx7kfdD0c.png?scale-down-to=512" alt="">
+                                </div>
+                                <div>
+                                    <h3 class="md:text-4xl max-md:text-2xl font-medium">"Mandala gave our brand new identity that truly resonates with our audience. The rebrand not only elevated our presence but also helped us secure investor confidence and funding!"</h3>
+                                </div>
+                                <div class="sm:flex items-center gap-4 border-b border-[#353535] max-md:p-2 md:pb-6 md:my-">
+                                    <div class="max-md:my-3">
+                                        <img class="rounded-full w-12 h-12 object-cover bg-cover" src="https://framerusercontent.com/images/b5y3qfYzvPX9R9yQzoe3BrYGhQ0.jpg?scale-down-to=1024" alt="">
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-lg max-md:text-[15px] font-medium">Priya.s</h2>
+                                        <p class="md:text-lg max-md:text-[15px] text-[#a5a5a5] font-sans font-normal">CMO of Canne Cosmetics</p>
+                                    </div>
+                                </div>
+                                <div class="flex md:gap-12 max-sm:flex-col max-sm:gap-4">
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">$11.5M</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Series A Raised</p>
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">20%</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Conversion Rate</p>
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">25%</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Lead generation</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide"> 
+                            <div class="text-white flex flex-col gap-8">
+                                <div class="w-1/5">
+                                    <img src="https://framerusercontent.com/images/TjkcK45g9Hiyezq4Ubil2FR55Y.png?scale-down-to=512" alt="">
+                                </div>
+                                <div>
+                                    <h3 class="md:text-4xl max-md:text-2xl font-medium">"Thanks to Mandala, our brand now has a clear and compelling identity. The rebrand boosted engagement, improved customer trust, and even opened doors to new business opportunities!"</h3>
+                                </div>
+                                <div class="sm:flex items-center gap-6 border-b border-[#353535] max-md:p-2 md:pb-6 md:my-4">
+                                    <div class="max-md:my-3">
+                                        <img class="rounded-full w-10 h-10 object-cover" src="https://framerusercontent.com/images/b5y3qfYzvPX9R9yQzoe3BrYGhQ0.jpg?scale-down-to=1024" alt="">
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-lg max-md:text-[15px] font-medium">Priya.s</h2>
+                                        <p class="md:text-lg max-md:text-[15px] text-[#a5a5a5] font-sans font-medium">CMO of Canne Cosmetics</p>
+                                    </div>
+                                </div>
+                                <div class="flex md:gap-12 max-sm:flex-col max-sm:gap-4">
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">60%</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Series A Raised</p>
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">50+</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Conversion Rate</p>
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">2x</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Lead generation</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide"> 
+                            <div class="text-white flex flex-col gap-8">
+                                <div class="w-1/5">
+                                    <img src="https://framerusercontent.com/images/sZmyqHz9ueqR2RJdASShj5iXgI.png?scale-down-to=512" alt="">
+                                </div>
+                                <div>
+                                    <h3 class="md:text-4xl max-md:text-2xl font-medium">"Mandala transformed our brand into something unforgettable. The new identity strengthened our connection with our audience and positioned us as a leader in our industry!"</h3>
+                                </div>
+                                <div class="sm:flex items-center gap-6 border-b border-[#353535] max-md:p-2 md:pb-6 md:my-4">
+                                    <div class="max-md:my-3">
+                                        <img class="rounded-full w-10 h-10 object-cover" src="https://framerusercontent.com/images/b5y3qfYzvPX9R9yQzoe3BrYGhQ0.jpg?scale-down-to=1024" alt="">
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-lg max-md:text-[15px] font-medium">Priya.s</h2>
+                                        <p class="md:text-lg max-md:text-[15px] text-[#a5a5a5] font-sans font-medium">CMO of Canne Cosmetics</p>
+                                    </div>
+                                </div>
+                                <div class="flex md:gap-12 max-sm:flex-col max-sm:gap-4">
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">24%</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Series A Raised</p>
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">3x</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Conversion Rate</p>
+                                    </div>
+                                    <div>
+                                        <h2 class="md:text-3xl max-md:text-xl font-medium text-white">5x</h2>
+                                        <p class="text-[#a5a5a5] md:text-[18px] max-md:text-sm font-sans font-normal">Lead generation</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section F  -->
+    <Section class="lg:px-20 lg:py-12 max-lg:py-8 max-lg:px-6 max-md:p-4">
+        <div class="flex flex-col items-center gap-3 justify-center">
+                <div class="lg:w-[60%] text-center">
+                    <span class="sm:text-lg max-sm:text-sm text-[#a5a5a5] tracking-widest uppercase" >pricing</span>
+                    <h3 class="md:text-5xl max-md:text-2xl font-normal">Flexible plans. Scalable <span class="border-[#ffe031] border-b-8 italic "> growth.</span>
+                    </h3>
+                </div>
+                <div>
+                    <p class="sm:text-lg max-sm:text-sm text-center font-medium text-[#a5a5a5]">From launch to scale, we’ve got you covered at every stage.</p>
+                </div>
+                <div class="flex gap-2 items-center cursor-pointer" >
+                    <p class="text-[20px] font-medium">Monthly</p>
+                    <div>
+                        <img src="img1.jpg" alt="">
+                    </div>
+                    <p class="text-[20px] font-normal text-[#a5a5a5]">Quarterly</p>
+                </div>
+                <div class="text-lg font-normal text-[#a5a5a5] flex items-center gap-1">
+                    <h1>Save <h2 class="font-bold font-sans">25%</h2>with Quarterly</h1>
+                </div>
+        </div>
+        <div class="flex justify-center max-sm:flex-col gap-4 my-6 max-md:w-full">
+            <div class="flex flex-col gap-5 border border-[#e8e8e8] rounded-2xl shadow-2xl/20 p-6 lg:w-[37%] max-lg:w-1/2 max-md:w-7/12 max-sm:w-full">
+                <h2 class="md:text-3xl max-md:text-2xl font-medium">Starter</h2>
+                <div class="flex flex-col gap-3">
+                    <h3 class="md:text-4xl max-md:text-3xl font-medium">$6,999 <span class="text-sm text-[#696969]">/month</span></h3>
+                    <p class="text-[#696969] md:text-[16px] max-md:text-[15px]">Unlimited design requests for companies that need ongoing support in multiple fields of design.</p>
+                </div>
+                <div>
+                    <a class="bg-[#100e0e] md:py-3 md:px-4 max-md:p-2 rounded-3xl text-white text-xl font-medium flex w-full text-center justify-center" href="#">Choose This Plan</a>
+                </div>
+                <ul class="flex flex-col gap-3 px-2">
+                    <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Brand strategy</li>
+                    <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> 8 Social media post/month</li>
+                    <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Basic content creation</li>
+                    <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> $1k Ad spend campaign</li>
+                    <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Basic SEO optimization</li>
+                    <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Monthly strategy reporting</li>
+                </ul>
+            </div>
+            <div class="border-[6px] border-[#ffe031] rounded-2xl lg:w-[37%] max-lg:w-1/2 max-md:w-7/12 max-sm:w-full">
+                <div class="flex justify-end">
+                    <span class="bg-[#ffe031] py-1 px-3 rounded-bl-2xl text-[13px] tracking-widest font-mono">POPULAR</span>
+                </div>
+                <div class="flex flex-col gap-5 shadow-2xl/20 md:p-6 max-md:p-5">
+                        <h2 class="md:text-3xl max-md:text-2xl font-medium">Starter</h2>
+                    <div class="flex flex-col gap-3">
+                        <h3 class="md:text-4xl max-md:text-3xl font-medium">$6,999 <span class="text-sm text-[#696969]">/month</span></h3>
+                        <p class="text-[#696969] md:text-[16px] max-md:text-[15px]">Unlimited design requests for companies that need ongoing support in multiple fields of design.</p>
+                    </div>
+                    <div>
+                        <a class="bg-[#100e0e] md:py-3 md:px-4 max-md:p-2 rounded-3xl text-white text-xl font-medium flex w-full text-center justify-center" href="#">Choose This Plan</a>
+                    </div>
+                    <ul class="flex flex-col gap-3 px-2">
+                        <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Brand strategy</li>
+                        <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> 8 Social media post/month</li>
+                        <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Basic content creation</li>
+                        <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> $1k Ad spend campaign</li>
+                        <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Basic SEO optimization</li>
+                        <li class="flex gap-2 items-center text-[#696969] md:text-[17px] max-md:text-[15px] font-sans font-normal"><i class="fa-solid fa-check text-[15px] text-[#a5a5a5]"></i> Monthly strategy reporting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="md:flex justify-center">
+            <div class="bg-black text-white md:flex gap-5 justify-between border border-[#e8e8e8] rounded-2xl shadow-2xl/20 md:p-8 max-md:p-5 lg:w-9/12 max-lg:w-9/9">
+                <div class="md:w-6/12 flex flex-col gap-3">
+                    <h2 class="md:text-3xl max-md:text-2xl font-medium">Bespoke</h2>
+                    <span class="text-[13px] text-[#a5a5a5] tracking-widest uppercase">Starts from</span>
+                    <div class="flex flex-col gap-3">
+                        <h3 class="md:text-4xl max-md:text-2xl font-medium">$6,999 <span class="text-sm text-[#a5a5a5]">/month</span></h3>
+                        <p class="text-[#a5a5a5] text-[16px]">Tailor-made with the flexibility to suit your needs.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-end max-md:py-3">
+                    <a class="text-[#100e0e] md:py-3 md:px-6 p-2 rounded-3xl bg-white text-xl font-medium flex w-full text-center justify-center" href="#">Choose This Plan</a>
+                </div>
+            </div>
+        </div>
+    </Section>
+    <!-- Section  -->
+    <section class="lg:px-20 lg:py-20 max-lg:py-8 max-lg:px-6 max-md:p-4 bg-[#f6f6f6]">
+        <div class="my-2 flex justify-center text-center" >
+            <h3 class="md:text-[45px] max-md:text-2xl font-normal">Questions? <span class="border-[#ffe031] border-b-8 italic "> Answered</span>
+        </div>
+        <div class="flex justify-center md:my-6">
+            <div class="md:w-8/12 flex flex-col gap-6">
+                <details class="group">
+                    <summary class="border-b border-gray-200 cursor-pointer select-none flex justify-between items-center md:px-5 md:py-6 max-md:p-3 md:text-lg max-md:text-[15px] font-medium transition">
+                        What services does your digital marketing agency offer?
+                        <span class="transform transition-transform duration-500 ease-in group-open:rotate-180 group-open:duration-500"><i class="fa-solid fa-plus"></i></span>
+                    </summary>
+                    <div class="px-5 py-4 md:text-lg max-md:text-[15px] text-gray-600">
+                        We provide a full range of digital marketing services, including SEO, social media marketing, paid advertising (PPC), content marketing, email marketing, and branding strategy. Our goal is to help businesses grow their online presence and attract more customers.
+                    </div>
+                </details>
+                <details class="group">
+                    <summary class="border-b border-gray-200 cursor-pointer select-none flex justify-between items-center md:px-5 md:py-6 max-md:p-3 md:text-lg max-md:text-[15px] font-medium transition">
+                        Do you work with small businesses and startups?
+                        <span class="transform transition-transform duration-500 ease-in group-open:rotate-180 group-open:duration-500"><i class="fa-solid fa-plus"></i></span>
+                    </summary>
+                    <div class="px-5 py-4 md:text-lg max-md:text-[15px] text-gray-600">
+                        Absolutely! We love working with small businesses and startups. Whether you're just launching or looking to scale, we create tailored marketing strategies that fit your budget and business goals.
+                    </div>
+                </details>
+                <details class="group">
+                    <summary class="border-b border-gray-200 cursor-pointer select-none flex justify-between items-center md:px-5 md:py-6 max-md:p-3 md:text-lg max-md:text-[15px] font-medium transition">
+                        Why should I choose your agency over others?
+                        <span class="transform transition-transform duration-500 ease-in group-open:rotate-180 group-open:duration-500"><i class="fa-solid fa-plus"></i></span>
+                    </summary>
+                    <div class="px-5 py-4 md:text-lg max-md:text-[15px] text-gray-600">
+                        We don’t just deliver services—we craft strategies that drive real results. With a focus on creativity, data-driven decisions, and personalized solutions, we help brands stand out in a crowded market. Plus, we treat your success as our own!
+                    </div>
+                </details>
+                <details class="group">
+                    <summary class="border-b border-gray-200 cursor-pointer select-none flex justify-between items-center md:px-5 md:py-6 max-md:p-3 md:text-lg max-md:text-[15px] font-medium transition">
+                        What branding services do you offer?
+                        <span class="transform transition-transform duration-500 ease-in group-open:rotate-180 group-open:duration-500"><i class="fa-solid fa-plus"></i></span>
+                    </summary>
+                    <div class="px-5 py-4 md:text-lg max-md:text-[15px] text-gray-600">
+                        We offer a full range of branding services, including logo design, brand identity development, messaging, brand strategy, and visual storytelling. Our goal is to create a strong, memorable brand that resonates with your audience.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <!-- section G  -->
+    <Section class="lg:px-20 lg:py-24 max-lg:py-8 max-lg:px-6 max-md:p-4 bg-white">
+        <div>
+            <div class="flex gap-4 items-center">
+                <h3 class="uppercase text-[15px] font-sans font-normal tracking-widest">blog</h3>
+                <span class="border-[#e8e8e8] border-b-1 w-full"></span>
+            </div>
+            <div>
+                <div class="lg:flex justify-between my-6">
+                    <div class="lg:w-[60%] max-md:my-4">
+                        <h3 class="md:text-5xl max-md:text-2xl font-medium">Insights to help your brand <span class="border-[#ffe031] border-b-8 italic ">grow</span>
+                    </h3>
+                    </div>
+                    <button class="flex items-center gap-3 relative group ps-4 pe-2 py-1 text-[#100e0e] text-xl font-medium border border-[#100e0e26] rounded-4xl overflow-hidden">
+                        <span class="absolute inset-0 bg-[#ffe031] translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
+                        <span class="relative transition duration-300 text-[16px]">More Insights</span>
+                        <span class="bg-[#ffe031] px-2 py-[2px] rounded-full relative z-10 group-hover:bg-black group-hover:text-[#ffe031] ">
+                            <i class="fa-solid fa-arrow-right text-lg"></i>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="lg:flex justify-between items-center gap-6">
+            <div class="lg:w-7/12 h-[540px] object-cover overflow-hidden rounded-xl relative my-8">
+                    <img class="w-full h-full object-cover rounded-xl hover:scale-125 transition-all transform duration-700 ease-in " src="https://framerusercontent.com/images/W2wQTEJAbRjxm5zOT5Kd6sTyOw.png" alt="">
+                    <div class="">
+                        <div class="absolute md:top-[25rem] max-md:hidden max-md:top-[40rem] max-sm:top-[36rem] md:w-full p-4 w-full bg-linear-to-b to-black rounded-b-3xl" >
+                            <h3 class="md:text-4xl max-md:text-xl text-white font-medium" >Marketing on a Budget: How to Get Big Results with Small Spends</h3>
+                            <span class="flex gap-2 items-center text-white" >
+                                <p class="md:tex-lg max-md:text-[15px]">Mar 2, 2025</p>
+                                <span class="text-2xl flex items-center" >
+                                    .
+                                </span>
+                                <p class="md:tex-lg max-md:text-[15px]">By Richard lee</p>
+                            </span>
+                        </div>
+                        <div class="absolute top-1 w-1/2 p-3">
+                            <div class="flex justify-between items-center h-auto">
+                                <span class="text-[12px] tracking-widest text-[#100e0e] font-sans bg-white px-2 py-1 rounded-3xl uppercase" >Marketing</span>
+                                <!-- <span class="bg-white p-2 px-3 rounded-full h-auto"><i class="fa-solid fa-arrow-right text-[#100e0e] text-lg"></i></span> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <div class="flex flex-col gap-3">
+                <div class="sm:flex gap-6 items-center">
+                    <div class="md:w-1/3 max-md:w-1/2 max-sm:w-full md:h-[170px] max-md:h-[300px] object-cover overflow-hidden rounded-xl relative ">
+                        <img class="w-full h-full object-cover rounded-xl hover:scale-125 transition-all transform duration-700 ease-in " src="https://framerusercontent.com/images/NSZF38GdMZfUjN59JWBxmlvxQY.png?scale-down-to=512" alt="">
+                    </div>
+                    <div class="flex flex-col gap-2 max-md:my-4">
+                        <div>
+                            <span class="border rounded-3xl text-[#100e0e] tracking-widest font-sans uppercase text-[12px] py-1 px-2">Social Media</span>
+                        </div>
+                        <h2 class="text-[20px] font-medium ">Social Media Strategies That Actually Work</h2>
+                        <span class="flex gap-2 items-center" >
+                                <p class="md:text-[15px] max-md:text-[15px] text-[#a5a5a5]">Mar 2, 2025</p>
+                            <span class="text-2xl flex items-center text-[#a5a5a5]">
+                                .
+                            </span>
+                                <p class="md:text-[15px] max-md:text-[15px] text-[#a5a5a5]">By Richard lee</p>
+                        </span>
+                    </div>
+                </div>
+                <div class="sm:flex gap-6 items-center">
+                <div class="md:w-1/3 max-md:w-1/2 max-sm:w-full md:h-[170px] max-md:h-[300px] object-cover overflow-hidden rounded-xl relative ">
+                    <img class="w-full h-full object-cover rounded-xl hover:scale-125 transition-all transform duration-700 ease-in " src="https://framerusercontent.com/images/jtTtgmU8RfazB5KDgSlvmnZbN8.jpg?scale-down-to=512" alt="">
+                </div>
+                <div class="flex flex-col gap-2 max-md:my-4">
+                    <div>
+                        <span class="border rounded-3xl text-[#100e0e] tracking-widest font-sans uppercase text-[12px] py-1 px-2">Social Media</span>
+                    </div>
+                    <h2 class="text-[20px] font-medium ">Social Media Strategies That Actually Work</h2>
+                    <span class="flex gap-2 items-center" >
+                            <p class="md:text-[15px] text-[#a5a5a5] max-md:text-[15px]">Mar 2, 2025</p>
+                        <span class="text-2xl flex items-center text-[#a5a5a5]">
+                            .
+                        </span>
+                            <p class="md:tex-lg max-md:text-[15px] text-[#a5a5a5]">By Richard lee</p>
+                    </span>
+                </div>
+                </div>
+                <div class="sm:flex gap-6 items-center">
+                    <div class="md:w-1/3 max-md:w-1/2 max-sm:w-full md:h-[170px] max-md:h-[300px] object-cover overflow-hidden rounded-xl relative ">
+                        <img class="w-full h-full object-cover rounded-xl hover:scale-125 transition-all transform duration-700 ease-in " src="https://framerusercontent.com/images/Zdck8IBa7OGbIDAZ0HXimRKVK0.png?scale-down-to=1024" alt="">
+                    </div>
+                    <div class="flex flex-col gap-2 max-md:my-4">
+                        <div>
+                            <span class="border rounded-3xl text-[#100e0e] tracking-widest font-sans uppercase text-[12px] py-1 px-2">Social Media</span>
+                        </div>
+                        <h2 class="text-[20px] font-medium ">Social Media Strategies That Actually Work</h2>
+                        <span class="flex gap-2 items-center" >
+                                <p class="md:text-[15px] text-[#a5a5a5] max-md:text-[15px]">Mar 2, 2025</p>
+                            <span class="text-2xl flex items-center text-[#a5a5a5]">
+                                .
+                            </span>
+                                <p class="md:tex-lg max-md:text-[15px] text-[#a5a5a5]">By Richard lee</p>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </Section>
+    <!-- Section H  -->
+    <Footer class="bg-[#100e0e] flex w-full relative justify-center bg-gradient-to from-gray-980 via-white to-gray-980">
+        <div class="relative w-full">
+            <video class="w-full md:h-[500px] max-md:h-[600px] max-sm:h-[760px] object-cover opacity-10 mask-b-from-50% mask-radial-[50%_90%] mask-radial-from-10%" autoplay muted src="https://framerusercontent.com/assets/yRnijo7PDqWkI1jNm8VMsqdm4.mp4"></video>
+            <div class="absolute top-4 lg:px-16 lg:py-12 max-lg:py-8 max-lg:px-4 w-full">
+                <div class="md:flex justify-between md:my-4 md:mb-16 max-md:p-4">
+                    <div class="flex flex-col gap-5">
+                        <div class="sm:w-1/5 max-sm:w-1/2">
+                            <img class="w-full object-cover opacity-35" src="https://framerusercontent.com/images/Ghngp1eoBYcwLedKoVMNKj2yEW0.png?scale-down-to=512" alt="">
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <div class="text-white flex flex-col gap-4">
+                                <h3 class=" md:w-1/2">
+                                    <span class="md:text-4xl max-md:text-3xl flex flex-col gap-3">
+                                        <span class=" font-medium md:text-4xl max-md:text-3xl">Let’s <span class="italic">Scale</span></span>
+                                        Your Brand.
+                                    </span>
+                                </h3>
+                                <p class="md:text-[16px] text-[#a5a5a5] font-normal max-md:text-sm md:w-2/3 font-sans">Feel free to reach our if you want to collaborate with us, or simply have a chat</p>
+                            </div>
+                            <div>
+                                <button class="flex items-center gap-3 relative group ps-4 pe-2 py-2 bg-[#00000000] text-white text-xl font-medium border border-[#696969] rounded-4xl overflow-hidden">
+                                    <span class="absolute -bottom-5 left-1/2 w-0 h-0 bg-[#ffe031] rounded-full group-hover:w-96 group-hover:h-96 transform -translate-x-1/2 transition-all duration-500 ease-out z-0"></span>
+                                    <span class="relative transition duration-300 group-hover:text-black text-[16px] tracking-tighter">Start a Project</span>
+                                    <span class="bg-[#ffe031] px-2 py-[2px] rounded-full relative z-10 group-hover:bg-black group-hover:text-[#ffe031] text-black ">
+                                        <i class="fa-solid fa-arrow-right text-lg"></i>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex max-md:justify-between gap-12 max-md:my-4">
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-xl font-medium text-white">Company</h3>
+                            <ul class="flex flex-col gap-1">
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Home</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Projects</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">About Us</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Blog</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Contact Us</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">404</a></li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-xl font-medium text-white">Follow Us</h3>
+                            <ul class="flex flex-col gap-1">
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Instagram</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Facebook</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">LinkedIn</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Behance</a></li>
+                                <li><a class="text-[#a5a5a5] text-[16px] font-normal font-sans hover:text-[#ffe031] transition-all ease-in" href="#">Dribbble</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:flex justify-between">
+                    <div class="flex max-sm:flex-col max-md:justify-center gap-3 items-center max-sm:mb-3">
+                        <a  class="text-lg font-medium hover:text-[#ffe031] transition-all ease-in text-white flex gap-3 items-center" href="#" > <i class="fa-solid fa-circle text-[12px] text-[#ffe031]"></i> +1 234 456 789</a>
+                        <a  class="text-lg font-medium hover:text-[#ffe031] transition-all ease-in text-white flex gap-3 items-center" href="#" > <i class="fa-solid fa-circle text-[12px] text-[#ffe031]"></i> hello@mandala.com</a>
+                    </div>
+                    <div class="flex max-sm:flex-col max-md:justify-center gap-3 items-center">
+                        <a class="text-[#a5a5a5] font-normal text-[16px] hover:text-[#ffe031] transition-all ease-in font-sans" href="#" >Made by Velox Themes</a>
+                        <a class="text-white font-normal text-[16px] hover:text-[#ffe031] transition-all ease-in font-sans" href="#" >Privacy Policy</a>
+                        <a class="text-white font-normal text-[16px] hover:text-[#ffe031] transition-all ease-in font-sans" href="#" >Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </Footer>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper2", {
+        rewind: true,
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        });
+    </script>
+
+
+
+
+
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+        loop: true,
+        speed: 5000, 
+        centeredSlides: false,
+        allowTouchMove: false,
+        slidesPerView: 3,
+        spaceBetween: 10,
+        autoplay: {
+            enabled: true, 
+            delay: 0
+        },
+        autoplay: {
+            delay: 0,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+            0: {
+                slidesPerView: 1.8,
+                spaceBetween: 15,
+            }, 
+            360: {
+                slidesPerView: 1.8,
+                spaceBetween: 15,
+            },
+            576: {
+                slidesPerView: 2.8,
+                spaceBetween: 15,
+            },
+            768: {
+                slidesPerView: 3,
+                spaceBetween: 10,
+            },
+            992: {
+                slidesPerView: 3,
+                spaceBetween: 10,
+            },
+            1200: {
+                slidesPerView: 6,
+                spaceBetween: 10,
+            },
+            1400: {
+                slidesPerView: 6,
+                spaceBetween: 10,
+            },
+        },
+        });
+    </script>
+
+
+
+    
+<!-- Optional: Script for toggling -->
+<script>
+    const toggleBtn = document.getElementById('toggleDrawer');
+    const drawer = document.getElementById('drawer');
+    const overlay = document.getElementById('overlay');
+
+    toggleBtn.addEventListener('click', () => {
+    drawer.classList.toggle('-translate-x-full');
+    overlay.classList.toggle('hidden');
+    });
+
+    overlay.addEventListener('click', () => {
+    drawer.classList.add('-translate-x-full');
+    overlay.classList.add('hidden');
+    });
+</script>
+</body>
+</html>

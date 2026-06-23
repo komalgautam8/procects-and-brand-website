@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- one css -->
+    <link href="put.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Fatninja-Framer-Website/</title>
+</head>
+<body>
+        <!-- Header section  -->
+        <header class="lg:px-12 lg:py-6 max-lg:p-4 max-lg:flex max-lg:justify-between absolute z-50 top-0 w-full">
+        <!-- Header -->
+            <div class="flex items-center justify-between">
+                <div class="md:w-[15%] max-md:w-[200%] max-sm:w-[100%]">
+                    <img class="" src="https://framerusercontent.com/images/8fu3GWpOFG4vWkiG2dhBwqvsaxE.svg" alt="">
+                </div>
+                <div class="lg:w-[62%] max-lg:w-full">
+                    <div class="flex justify-between items-center">
+                        <ul class="flex gap-8 max-md:hidden">
+                            <div class="relative inline-block group">
+                                <a href="#" class="text-[#9a9d9f] hover:text-[#c9ec06] transition-all ease-in text-[16px] font-semibold duration-300 tracking-tight capitalize">
+                                    All pages
+                                    <i class="fa-solid fa-chevron-down text-sm ps-2"></i>
+                                </a>
+                                <!-- Dropdown Menu -->
+                                <div class="absolute hidden group-hover:block bg-[#030e14] border-4 border-[#072733] text-white shadow-lg rounded-xl -left-24 -mt-6 w-[630px] h-auto z-50">
+                                    <div class="py-6 px-10 flex gap-4 w-[630px]">
+                                        <ul class="w-10/38">
+                                            <li><a class="hover:text-[#c9ec06]" href="#">Home</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">NFT Collection</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">About</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">Team</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">Contact</a></li>
+                                        </ul>
+                                        <ul>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">Blog</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">Blog Detals</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">Privacy Policy</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">Terms & Condition</a></li>
+                                            <li><a class="hover:text-[#c9ec06]" href="#">404</a></li>
+                                        </ul>
+                                        <div class="w-1/3">
+                                            <div class="p-2">
+                                                <h2 class="text-3xl">Explore Collection</h2>
+                                            </div>
+                                            <div class="object-cover overflow-hidden h-32">
+                                                <img class="w-full object-cover" src="https://framerusercontent.com/images/OoBef7HplXLeVNtVPPtLjJRgWs4.png?scale-down-to=1024" alt="">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="text-[#9a9d9f] hover:text-[#c9ec06] transition-all ease-in text-[16px] font-semibold tracking-tight capitalize">Collection</a>
+                            <a href="#" class="text-[#9a9d9f] hover:text-[#c9ec06] transition-all ease-in text-[16px] font-semibold tracking-tight capitalize">About</a>
+                            <a href="#" class="text-[#9a9d9f] hover:text-[#c9ec06] transition-all ease-in text-[16px] font-semibold tracking-tight capitalize">Blog</a>
+                        </ul>
+                            <div class="flex gap-8 max-md:hidden">
+                                <!-- <button class="flex items-center gap-1 relative group ps-3 pe-2 py-[8px] text-[#100e0e] text-[16px] tracking-tight font-medium border border-[#100e0e26] rounded-4xl overflow-hidden">
+                                    <span class="absolute inset-0 bg-[#ffe031] translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
+                                    <span class="relative transition duration-300 text-[16px]">Start a Project</span>
+                                    <span class="bg-[#ffe031] px-2 py-[2px] rounded-full relative z-10 group-hover:bg-black group-hover:text-[#ffe031] ">
+                                        <i class="fa-solid fa-arrow-right text-lg"></i>
+                                    </span>
+                                </button> -->
+                                <!-- <button class="bg-[#c9ec06] text-white px-6 py-3 rounded flex items-center justify-center transition-all duration-300 hover:shadow-[0_0_15px_#c9ec06]">
+                                    Hover Me
+                                </button> -->
+                                <div class="relative inline-flex items-center justify-center group overflow-hidden rounded">
+                                <!-- Button -->
+                                    <button class="relative z-10 px-6 py-3 bg-[#c9ec06] text-[#030e14] font-bold rounded-xl transition duration-300">
+                                        Explore  NFTs
+                                    </button>
+                                    <!-- Rotated Gradient Light -->
+                                    <!-- <div class="absolute w-[150%] h-[200%] bg-[linear-gradient(90deg,#d3ed05_0%,white_50%,#d3ed05_100%)] blur-md opacity-60 rotate-[-42deg] left-[-70%] top-[-50%] transform origin-center group-hover:translate-x-full transition-transform duration-700 ease-in-out">
+                                    lkcofofckdo
+                                    </div> -->
+                                </div>
+
+                            </div>
+                    </div>
+                </div>
+            </div>
+                <div class="max-md:visible md:hidden">
+                    <i id="toggleDrawer" class="fa-solid fa-bars-staggered bg-[#100e0e] text-white text-xl p-2 rounded-full "></i>
+                </div>
+                <div class="max-md:visible md:hidden max-md:flex-col absolute z-50">
+                    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"></div>
+                    <!-- Offcanvas Sidebar -->
+                    <div id="drawer" class=" fixed top-0 left-0 h-full w-64 bg-[#50505045] shadow-lg transform -translate-x-full transition-transform duration-300 z-50">
+                        <div class="w-[80%] p-2 my-6">
+                            <img class="" src="https://framerusercontent.com/images/8fu3GWpOFG4vWkiG2dhBwqvsaxE.svg" alt="">
+                        </div>
+                            <div class="flex flex-col my-6">
+                                <ul class=" flex flex-col gap-4 p-4 space-y-2">
+                                <a href="#" class="text-[#9a9d9f] hover:text-[#f6f7f9] transition-all ease-in text-[16px]">projects</a>
+                                <a href="#" class="text-[#9a9d9f] hover:text-[#f6f7f9] transition-all ease-in text-[16px]">About Us</a>
+                                <a href="#" class="text-[#9a9d9f] hover:text-[#f6f7f9] transition-all ease-in text-[16px]">Blog</a>
+                                <a href="#" class="text-[#9a9d9f] hover:text-[#f6f7f9] transition-all ease-in text-[16px]">Contact Us</a>
+                            </ul>
+                            </div>
+                    </div>
+                </div>
+        </header>
+        <!-- Hero Section  -->
+        <Section>
+            <div class="flex justify-center relative">
+                <img class="w-full object-cover lg:h-[1266px] max-lg:h-[1150px] max-md:h-[2096px] max-sm:h-[1729px] max-[335px]:h-[1512px] bg-green-950 bg-blend-overlay brightness-50" src="https://framerusercontent.com/images/AMNoMN6TjEY2VvvBUrqVUv83y0.png?scale-down-to=2048" alt="">
+            </div>
+            <div class="absolute top-28">
+                    <div class="text-center flex flex-col md:gap-8 max-md:gap-4">
+                        <div>
+                            <h4 class="lg:text-7xl max-lg:text-5xl max-md:text-3xl text-[#f6f7f9cc] uppercase md:leading-24">unmask the 
+                            <h2 class="lg:text-7xl max-lg:text-5xl max-md:text-3xl text-white uppercase">future of nfts</h2>
+                        </h4>
+                        </div>
+                        <div>
+                            <p class="text-[#f6f7f9cc] md:text-lg max-md:text-sm">Collect, trade, and stealth mint exclusive masked ninja nfts in the</p>
+                            <p class="text-[#f6f7f9cc] md:text-lg max-md:text-sm">shadows of the blockchain.</p>
+                        </div>
+                        <div>
+                            <button class="relative group overflow-hidden bg-[#c9ec06] text-[17px] py-3 px-6 rounded-xl font-medium  transition-transform duration-300">
+                                <span class="relative z-10 flex items-center gap-2">
+                                    Explore All NFTs
+                                </span>
+                                
+                                <span class="absolute top-0 left-[-100px] w-[100px] h-full opacity-100 bg-gradient-to-r from-transparent via-white/80 to-transparent animate-shine"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="w-full md:flex justify-between py-16 px-8 bg-linear-to-t from-[#81c315] to-[#a7e74004]">
+                        <div class="lg:w-1/3 max-lg:w-1/2 max-sm:w-full">
+                            <div class="border border-[#ffffff33] relative p-4 rounded-4xl md:w-9/11 max-md:w-7/12 max-sm:w-1/1">
+                                <img class="w-full object-cover " src="https://framerusercontent.com/images/G2GjKEmnYRwTakYCVz5bqAMpg.svg" alt="">
+                                <div class="absolute ">
+                                    <div class="bg-black blur-2xl">
+                                        <p>Lorem ipsum dolor sit amet consectetur.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-2 md:py-6 max-md:py-3">
+                                <h3 class="text-white md:text-[26px] max-md:text-2xl lg:text-nowrap uppercase flex w-full">🧩 shadowfang #1729</h3>
+                                <p class="md:text-lg max-md:text-sm text-white">Never reflects light—and his presence </p>
+                                <p class="md:text-lg max-md:text-sm text-white">is felt only after it’s too late.</p>
+                            </div>
+                        </div>
+                        <div>
+                            <img class="w-full h-full" src="https://framerusercontent.com/images/PU3qayNkkTpSqPCq3jAcnOFmjU.svg" alt="">
+                        </div>
+                        <div class="md:w-5/16">
+                            <div class=" rounded-4xl bg-gradient-to-l from-[#00000000] to-[#030e1433] to-75%">
+                                <div class="flex flex-col md:gap-16 max-md:gap-6 lg:py-12 max-lg:py-6 lg:px-16 max-lg:px-6">
+                                    <div class="text-white flex flex-col md:gap-3 max-md:gap-2">
+                                        <h3 class="lg:text-5xl max-lg:text-4xl max-md:text-2xl">500+</h3>
+                                        <p class="lg:text-lg max-lg:text-[16px] max-md:text-sm">Unique masked ninja NFTs</p>
+                                    </div>
+                                    <div class="text-white flex flex-col md:gap-3 max-md:gap-2">
+                                        <h3 class="lg:text-5xl max-lg:text-4xl max-md:text-2xl">48hours</h3>
+                                        <p class="lg:text-lg max-lg:text-[16px] max-md:text-sm">Sold Out during presale launch</p>
+                                    </div>
+                                    <div class="text-white flex flex-col md:gap-3 max-md:gap-2">
+                                        <h3 class="lg:text-5xl max-lg:text-4xl max-md:text-2xl">6.5%</h3>
+                                        <p class="lg:text-lg max-lg:text-[16px] max-md:text-sm">Royalty Fee Breakdown</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#94c877] ">
+                        <img class="w-full object-cover py-2" src="https://framerusercontent.com/images/rHLGOkY3rxhA45ok1YdPbKTfpcg.svg" alt="">
+                        <img class="w-full object-cover absolute bottom-24" src="https://framerusercontent.com/images/pR9dZNGUhdwdjDQ76yF1ie0R6BE.png?scale-down-to=2048" alt="">
+                        <img class="w-full object-cover" src="https://framerusercontent.com/images/9ArU7pxiwMDROIga0S0baaGQM.png?scale-down-to=2048" alt="">
+                    </div>
+                </div>
+        </Section>
+        <!-- About Section  -->
+        <Section class="bg-[#030e14] lg:py-16 lg:px-10 max-lg:py-8 max-lg:px-4 max-md:p-4">
+            <Div class="flex flex-col justify-center text-center lg:py-16 max-lg:my-8">
+                <h5 class="uppercase lg:text-[15px] max-lg:text-sm font-light text-[#d3ed05]">About nftninja</h5>
+                <div class="flex flex-col gap-2 md:leading-12">
+                    <h1 class="lg:text-[47px] max-lg:text-2xl max-md:text-xl uppercase text-white ">nftninja is a limited collection </h1>
+                    <h1 class="lg:text-[48px] max-lg:text-2xl max-md:text-xl uppercase text-white md:opacity-45">of 5,000</h1>
+                    <h1 class="lg:text-[47px] max-lg:text-2xl max-md:text-xl uppercase text-white md:opacity-45">warriors.</h1>
+                </div>
+            </Div>
+            <div class="flex justify-between max-md:flex-col px-6 max-md:my-6 gap-4 ">
+                <div class="border-1 rounded-4xl md:w-1/3 border-[#ffffff33] hover:-rotate-12 transition-all duration-500 relative">
+                    <div class="p-3">
+                        <img class="w-full object-cover relative" src="https://framerusercontent.com/images/G2GjKEmnYRwTakYCVz5bqAMpg.svg" alt="">
+                    </div>
+                    <div class=" max-md:hidden absolute bottom-8 left-2 bg-[#030e1499] backdrop-blur-md border-1 border-[#c9ec0680] py-2 px-3 m-2 rounded-3xl flex items-center justify-between gap-48">
+                        <div class="flex flex-col gap-3">
+                            <p class="flex items-center text-white font-medium">Rarity Score:</p>
+                            <h2 class="text-white font-medium">8.7/10</h2>
+                        </div>
+                        <div>
+                            <a class="bg-[#d3ed05] p-4 rounded-full flex items-center" href="#"><i class="fa-solid fa-arrow-right text-2xl text-[]"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-1 rounded-4xl md:w-1/3 border-[#ffffff33] hover:rotate-12 transition-all duration-500 relative">
+                    <div class="p-3">
+                        <img class="w-full object-cover relative rounded-4xl" src="https://framerusercontent.com/images/Aalew56kBlkyaHQYY3wkFNANc.svg" alt="">
+                    </div>
+                    <div class=" max-md:hidden absolute bottom-8 left-2 bg-[#030e1499] backdrop-blur-md border-1 border-[#c9ec0680] py-2 px-3 m-2 rounded-3xl flex items-center justify-between gap-48">
+                        <div class="flex flex-col gap-3">
+                            <p class="flex items-center text-white font-medium">Rarity Score:</p>
+                            <h2 class="text-white font-medium">8.7/10</h2>
+                        </div>
+                        <div>
+                            <a class="bg-[#d3ed05] p-4 rounded-full flex items-center" href="#"><i class="fa-solid fa-arrow-right text-2xl text-[]"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-1 rounded-4xl md:w-1/3 border-[#ffffff33] hover:-rotate-12 transition-all duration-500 relative">
+                    <div class="p-3">
+                        <img class="w-full object-cover relative" src="https://framerusercontent.com/images/3dd075hWs8AjuUV9jGlz3I84.svg" alt="">
+                    </div>
+                    <div class=" max-md:hidden absolute bottom-8 left-2 bg-[#030e1499] backdrop-blur-md border-1 border-[#c9ec0680] py-2 px-3 m-2 rounded-3xl flex items-center justify-between gap-48">
+                        <div class="flex flex-col gap-3">
+                            <p class="flex items-center text-white font-medium">Rarity Score:</p>
+                            <h2 class="text-white font-medium">8.7/10</h2>
+                        </div>
+                        <div>
+                            <a class="bg-[#d3ed05] p-4 rounded-full flex items-center" href="#"><i class="fa-solid fa-arrow-right text-2xl text-[]"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:my-28 max-lg:my-8">
+                <div class="flex flex-col gap-2 justify-center text-center items-center md:leading-12">
+                    <h1 class="lg:text-[48px] max-lg:text-2xl uppercase text-white md:opacity-45">Each ninja is uniquely crafted </h1>
+                    <h1 class="lg:text-[47px] max-lg:text-2xl uppercase text-white ">with rare traits and hidden</h1>
+                    <h1 class="lg:text-[47px] max-lg:text-2xl uppercase text-white ">power.</h1>
+                </div>
+                <div class="flex flex-col gap-6 justify-center items-center md:leading-12 lg:my-16 lg:mt-28 max-lg:my-6">
+                    <h5 class="uppercase lg:text-[15px] max-lg:text-sm font-extralight text-[#d3ed05] tracking-widest">features  </h5>
+                    <div class="flex flex-col gap-5 md:leading-12">
+                        <h1 class="lg:text-[47px] max-lg:text-2xl uppercase text-white ">Unlock The Perks </h1>
+                        <div class="flex flex-col gap-3">
+                            <p class="lg:text-lg max-lg:text-sm font-medium h-5 text-[#9fa3a5] text-center">A stealth-crafted ecosystem built for sustainability, utility, and </p>
+                            <p class="lg:text-lg max-lg:text-sm font-medium h-5 text-[#9fa3a5] text-center">long-term holder value.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:py-16 lg:px-10 max-lg:py-8 max-lg:px-4">
+                <div class="bg-[#04141c] py-8 px-12 md:w-1/2 ">
+                    <div>
+                        <h3 class="md:text-4xl max-md:text-2xl uppercase font-medium text-white">Collectible and</h3>
+                        <h3 class="md:text-4xl max-md:text-2xl uppercase font-medium text-white">Unique  Ninjas</h3>
+                    </div>
+                    <div>
+                        <img src="https://framerusercontent.com/images/X39pZLCdkVaalzkGwyfd2dy76M.png?scale-down-to=1024" alt="">
+                    </div>
+                </div>
+            </div>
+        </Section>
+
+
+
+
+
+
+
+<!-- Optional: Script for toggling -->
+<script>
+    const toggleBtn = document.getElementById('toggleDrawer');
+    const drawer = document.getElementById('drawer');
+    const overlay = document.getElementById('overlay');
+
+    toggleBtn.addEventListener('click', () => {
+    drawer.classList.toggle('-translate-x-full');
+    overlay.classList.toggle('hidden');
+    });
+
+    overlay.addEventListener('click', () => {
+    drawer.classList.add('-translate-x-full');
+    overlay.classList.add('hidden');
+    });
+</script>
+
+
+
+</body>
+</html>
